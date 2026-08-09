@@ -8,47 +8,52 @@
 <meta name="description" content="Smart Contract Engineer, Solidity, Web3 Developer">
 <meta name="keywords" content="Solidity, Smart Contract, Web3, Blockchain, EVM, DeFi, Ethereum, Protocol Design, Access Control">
 <style>
+  @page { size: A4 portrait; margin: 0; }
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
   body {
     font-family: "Computer Modern", "Latin Modern", Georgia, "Times New Roman", serif;
-    font-size: 10pt; line-height: 1.4; color: #1a1a1a;
+    font-size: 10pt; line-height: 1.5; color: #1a1a1a;
     background: #e5e5e5; -webkit-font-smoothing: antialiased;
   }
   .page {
     width: 210mm; min-height: 297mm; margin: 20px auto;
-    padding: 10mm 14mm; background: #ffffff;
+    padding: 6mm 15mm 12mm 15mm; background: #ffffff;
     box-shadow: 0 4px 8px rgba(0,0,0,0.1);
   }
-  .header { text-align: center; margin-bottom: 8px; }
-  .header h1 { font-size: 22pt; font-weight: bold; letter-spacing: 0.02em; line-height: 1.1; color: #000; margin-bottom: 3px; }
-  .header .tagline { font-size: 9.5pt; font-weight: bold; color: #555; margin-bottom: 3px; letter-spacing: 0.02em; }
-  .header .contacts { font-size: 8.5pt; color: #333; line-height: 1.5; }
+  .header { text-align: center; margin-bottom: 10px; }
+  .header h1 { font-size: 24pt; font-weight: bold; letter-spacing: 0.02em; line-height: 1.1; color: #000; margin-bottom: 3px; }
+  .header .tagline { font-size: 10pt; font-weight: bold; color: #555; margin-bottom: 3px; letter-spacing: 0.02em; }
+  .header .contacts { font-size: 9pt; color: #333; line-height: 1.6; }
   .header .contacts a { color: #1a56c4; text-decoration: none; }
-  .sep { color: #777; margin: 0 5px; }
+  .sep { color: #777; margin: 0 6px; }
+  
   .section-title {
-    font-size: 9.5pt; font-weight: bold; text-transform: uppercase;
-    letter-spacing: 0.05em; color: #000; padding-bottom: 2px;
-    margin-top: 10px; margin-bottom: 4px; border-bottom: 1px solid #777;
+    font-size: 10pt; font-weight: bold; text-transform: uppercase;
+    letter-spacing: 0.05em; color: #000; padding-bottom: 3px;
+    margin-top: 13px; margin-bottom: 7px; border-bottom: 1px solid #777;
   }
-  .summary { font-size: 8.8pt; line-height: 1.45; text-align: justify; margin-bottom: 3px; }
-  .skills { font-size: 8.8pt; line-height: 1.5; }
-  .skills p { margin-bottom: 1px; }
-  .entry { margin-top: 7px; }
+  
+  .summary { font-size: 9pt; line-height: 1.6; text-align: justify; margin-bottom: 6px; }
+  
+  .skills { font-size: 9pt; line-height: 1.6; }
+  .skills p { margin-bottom: 3px; }
+  
+  .entry { margin-top: 12px; }
   .entry-header { display: flex; justify-content: space-between; align-items: baseline; }
-  .entry-title { font-size: 9.5pt; font-weight: bold; color: #000; }
-  .entry-title a { color: #1a56c4; text-decoration: none; font-size: 8pt; font-weight: normal; margin-left: 4px; }
-  .entry-date { font-size: 8.5pt; color: #555; white-space: nowrap; }
-  .entry-stack { font-size: 8.5pt; color: #555; font-style: italic; margin-top: 1px; margin-bottom: 2px; }
+  .entry-title { font-size: 10pt; font-weight: bold; color: #000; }
+  .entry-title a { color: #1a56c4; text-decoration: none; font-size: 8.5pt; font-weight: normal; margin-left: 4px; }
+  .entry-date { font-size: 9pt; color: #555; white-space: nowrap; }
+  .entry-stack { font-size: 9pt; color: #555; font-style: italic; margin-top: 2px; margin-bottom: 3px; }
 
   ul.bullets {
-    margin: 2px 0 0 0;
+    margin: 3px 0 0 0;
     padding-left: 0;
     list-style: none;
   }
   ul.bullets li {
-    font-size: 8.8pt;
-    line-height: 1.4;
-    margin-bottom: 2px;
+    font-size: 9pt;
+    line-height: 1.5;
+    margin-bottom: 4px;
     padding-left: 0;
     text-align: justify;
     text-indent: 0;
@@ -58,14 +63,14 @@
     content: '';
   }
 
-  .core-suite-wrapper { margin-top: 7px; }
-  .edu-row { display: flex; justify-content: space-between; align-items: baseline; font-size: 8.8pt; line-height: 1.5; margin-bottom: 3px; }
+  .core-suite-wrapper { margin-top: 12px; }
+  .edu-row { display: flex; justify-content: space-between; align-items: baseline; font-size: 9pt; line-height: 1.6; margin-bottom: 4px; }
   .edu-left { flex: 1; }
   .edu-year { color: #555; white-space: nowrap; flex-shrink: 0; }
 
   @media print {
     body { background: #ffffff; }
-    .page { margin: 0; padding: 8mm 12mm; box-shadow: none; width: 100%; }
+    .page { margin: 0; padding: 6mm 15mm 12mm 15mm; box-shadow: none; width: 100%; height: 100%; }
     a { color: #1a56c4 !important; }
   }
 </style>
@@ -92,9 +97,9 @@
   </div>
 
   <div class="section-title">Summary</div>
-  <div class="summary">
-    Solidity engineer specializing in complex multi-contract DeFi architecture: RWA tokenization, perpetuals DEX, insurance vaults, DAO governance, and keeper automation networks. Deployed 70+ verified contracts across Base Mainnet and EVM testnets with zero critical or high-severity Slither findings. Consistent focus on correctness over convenience: invariant-proven solvency, threat-modeled security, and measurable gas reduction via packed storage layouts. Open to full-time or contract remote roles; any timezone.
-  </div>
+ <div class="summary">
+  Solidity engineer specializing in production-grade, multi-contract DeFi protocol architecture across Base Mainnet and EVM networks. Expertise spans RWA tokenization, perpetuals DEX, insurance vaults, DAO governance, and keeper automation, with 70+ verified contracts deployed and zero critical or high-severity Slither findings. Architects and audits complete protocol stacks independently, focusing on threat-modeled security, invariant-proven solvency, and Yul-optimized gas reduction across every deployment.
+</div>
 
   <div class="section-title">Technical Skills</div>
   <div class="skills">
@@ -114,9 +119,9 @@
     </div>
     <div class="entry-stack">Protocol Architecture &nbsp;&nbsp;&nbsp; Remote &nbsp;&nbsp;&nbsp; India</div>
     <ul class="bullets">
-      <li style="margin-bottom: 5px;">Architected and deployed <strong>70+ verified smart contracts</strong> across multi-contract DeFi protocols: RWA tokenization (ERC-3643, on-chain compliance), perpetuals DEX (ERC-4337, Chainlink CCIP, 50x leverage), decentralized insurance (ERC-4626, Aave V3 yield routing), DAO governance (TimelockController, rage-quit, flash-loan-resistant voting), and keeper automation across Base Mainnet and EVM testnets with <strong>zero high-severity Slither findings</strong>.</li>
-      <li style="margin-bottom: 5px;">Owned the complete engineering lifecycle across every protocol: threat-modeled architecture, authored and audited Solidity, proved protocol correctness via Foundry stateful invariant fuzzing, and shipped production-grade Next.js/Wagmi frontends.</li>
-      <li style="margin-bottom: 5px;">Implemented advanced EVM primitives including UUPS collision-safe upgradeable proxies, ERC-4337 smart accounts with custom session-key paymasters, Merkle yield distributors, and on-chain SVG art engines; achieved 20-35% gas reduction via Yul assembly, packed storage layout, and O(1) data structures.</li>
+      <li>Architected and deployed <strong>70+ verified smart contracts</strong> across multi-contract DeFi protocols: RWA tokenization (ERC-3643, on-chain compliance), perpetuals DEX (ERC-4337, Chainlink CCIP, 50x leverage), decentralized insurance (ERC-4626, Aave V3 yield routing), DAO governance (TimelockController, rage-quit, flash-loan-resistant voting), and keeper automation across Base Mainnet and EVM testnets with <strong>zero high-severity Slither findings</strong>.</li>
+      <li>Owned the complete engineering lifecycle across every protocol: threat-modeled architecture, authored and audited Solidity, proved protocol correctness via Foundry stateful invariant fuzzing, and shipped production-grade Next.js/Wagmi frontends.</li>
+      <li>Implemented advanced EVM primitives including UUPS collision-safe upgradeable proxies, ERC-4337 smart accounts with custom session-key paymasters, Merkle yield distributors, and on-chain SVG art engines; achieved 20-35% gas reduction via Yul assembly, packed storage layout, and O(1) data structures.</li>
     </ul>
   </div>
 
@@ -126,13 +131,14 @@
     <div class="entry-header">
       <div class="entry-title">
         Nexus RWA Protocol: Institutional-Grade RWA Tokenization
+        <a href="https://nexus-rwa-protocol.vercel.app/">[live]</a>
         <a href="https://github.com/NexTechArchitect/Nexus-RWA-Protocol">[github]</a>
       </div>
       <div class="entry-date">Aug 2026</div>
     </div>
     <div class="entry-stack">Solidity &nbsp;&nbsp; ERC-3643 &nbsp;&nbsp; Chainlink Automation &amp; Oracles &nbsp;&nbsp; Merkle Yield &nbsp;&nbsp; Base Mainnet &nbsp;&nbsp; Foundry</div>
     <ul class="bullets">
-      <li>On-chain compliance engine intercepts every ERC-20 transfer in real-time, validating KYC tier, OFAC sanctions, and jurisdictional rules with zero off-chain API dependency; Chainlink-automated Merkle yield drops serve thousands of investors at O(1) gas; NAV oracle with 15% circuit breaker auto-pauses on flash-crash; legal clawback natively role-gated with immutable on-chain proofs. <strong>6 contracts on Base Mainnet. 219+ tests, stateful invariant fuzzing. Slither: 0 Critical, 0 High.</strong></li>
+      <li>Institutional-grade RWA tokenization engine with real-time on-chain compliance (KYC/OFAC), Chainlink-automated Merkle yield distribution at O(1) gas, and circuit-breaker-protected NAV oracles. <strong>Deployed on Base Mainnet.</strong></li>
     </ul>
   </div>
 
@@ -147,7 +153,7 @@
     </div>
     <div class="entry-stack">Solidity &nbsp;&nbsp; ETH Bonding &amp; Slashing &nbsp;&nbsp; Base Mainnet &nbsp;&nbsp; Foundry</div>
     <ul class="bullets">
-      <li>Permissionless keeper network: ETH-bonded operators execute jobs and earn rewards; 3 slashes trigger autonomous jail state. ExecutionEngine isolates reverting target calls via try/catch boundaries so gas-griefing failures never block the batch queue. O(1) swap-and-pop active queue and pull-payment treasury. <strong>3 contracts on Base Mainnet. Slither: 0 Critical, 0 High.</strong></li>
+      <li>Permissionless keeper network with ETH-bonded operator slashing, try/catch gas-griefing isolation, and O(1) swap-and-pop batch queues for autonomous job execution. <strong>Deployed on Base Mainnet.</strong></li>
     </ul>
   </div>
 
@@ -162,7 +168,7 @@
     </div>
     <div class="entry-stack">Solidity 0.8.24 &nbsp;&nbsp; ERC-4626 &nbsp;&nbsp; Aave V3 &nbsp;&nbsp; DAO Governance &nbsp;&nbsp; ERC-5484 &nbsp;&nbsp; Base Mainnet</div>
     <ul class="bullets">
-      <li>ERC-4626 vault routes idle USDC into Aave V3 pools for automated LP yield; flash-loan-resistant DAO enforces block.number-1 snapshot voting; dynamic soulbound PolicyNFTs render real-time coverage states with fully on-chain SVG art. <strong>8 contracts on Base Mainnet. Slither: 0 Critical, 0 High.</strong></li>
+      <li>ERC-4626 vault with automated Aave V3 LP yield routing, flash-loan-resistant snapshot governance, and dynamic soulbound PolicyNFTs rendering fully on-chain SVG art. <strong>Deployed on Base Mainnet.</strong></li>
     </ul>
   </div>
 
@@ -177,7 +183,7 @@
     </div>
     <div class="entry-stack">Solidity &nbsp;&nbsp; ERC-4337 &nbsp;&nbsp; Chainlink CCIP &amp; Oracles &nbsp;&nbsp; Sepolia &nbsp;&nbsp; Foundry</div>
     <ul class="bullets">
-      <li>Full on-chain perps engine: ERC-4337 paymaster sponsors 100% of gas; Chainlink staleness-guarded oracles prevent manipulation; CCIP cross-chain margin with per-trader nonce deduplication; minimum-liquidity genesis burn guards against LP share inflation. <strong>15 contracts on Sepolia. Invariant fuzzing: zero solvency violations. Slither: 0 Critical, 0 High.</strong></li>
+      <li>On-chain perps exchange featuring 100% gasless ERC-4337 paymasters, staleness-guarded Chainlink price feeds, CCIP cross-chain margin, and inflation-protected LP shares. <strong>Deployed on Sepolia.</strong></li>
     </ul>
   </div>
 
@@ -192,7 +198,7 @@
     </div>
     <div class="entry-stack">Solidity &nbsp;&nbsp; TimelockController &nbsp;&nbsp; Aave V3 Treasury &nbsp;&nbsp; ERC-4337 &nbsp;&nbsp; Rage-Quit &nbsp;&nbsp; Sepolia</div>
     <ul class="bullets">
-      <li>48H TimelockController + VetoCouncil blocks flash-governance attacks; rage-quit module allows dissenting minorities to redeem proportional treasury assets before hostile execution; Aave V3 treasury yield integration; ERC-4337 gasless voting; ProposalGuard prevents spam. <strong>256 tests, zero failures. Slither: 0 Critical, 0 High.</strong></li>
+      <li>Flash-attack resistant DAO with 48H TimelockController, minority treasury rage-quit module, Aave V3 yield integration, and ERC-4337 gasless voting. <strong>Deployed on Sepolia.</strong></li>
     </ul>
   </div>
 
@@ -207,26 +213,20 @@
     </div>
     <div class="entry-stack">Polkadot Hub Testnet &nbsp;&nbsp; Chainlink CCIP &nbsp;&nbsp; Foundry &nbsp;&nbsp; Next.js 15</div>
     <ul class="bullets">
-      <li>Non-custodial 50x leverage exchange ported to Polkadot Hub Testnet; CCIP cross-chain margin with nonce replay protection; live Binance WebSocket PnL rendering; invariant-proven vault solvency. <strong>Polkadot Solidity Hackathon 2026 submission. Slither: 0 Critical, 0 High.</strong></li>
+      <li>Non-custodial 50x leverage exchange with CCIP cross-chain margin, nonce replay protection, and real-time Binance WebSocket PnL rendering. <strong>Polkadot Solidity Hackathon 2026 submission.</strong></li>
     </ul>
   </div>
 
-  <div class="entry core-suite-wrapper">
+ <div class="entry core-suite-wrapper">
     <div class="entry-header">
       <div class="entry-title">
-        Core Protocol Suite
+        Additional Smart Contracts & EVM Primitives
         <a href="https://github.com/NexTechArchitect?tab=repositories">[github]</a>
       </div>
       <div class="entry-date">2024 - 2025</div>
     </div>
-    <div class="entry-stack">Solidity &nbsp;&nbsp; Foundry &nbsp;&nbsp; EVM Tooling</div>
     <ul class="bullets">
-      <li><strong>DSC Stablecoin:</strong> Overcollateralized Chainlink-backed stablecoin with fuzz-proven solvency invariants.</li>
-      <li><strong>UUPS V1-to-V3 Migration:</strong> Storage-collision-safe proxy upgrade with atomic state migration logic.</li>
-      <li><strong>Merkle + EIP-712 Airdrop:</strong> MEV-resistant; EIP-712 domain signature binding prevents front-run claim theft.</li>
-      <li><strong>Chainlink VRF Lottery:</strong> Provably fair autonomous raffle; CEI-compliant with zero reentrancy surface.</li>
-      <li><strong>ERC-721 Dynamic SVG NFTs:</strong> Generative on-chain SVG art engine with zero IPFS dependency.</li>
-      <li><strong>ERC-20 with RBAC &amp; Circuit Breaker:</strong> Pausable, deflationary burn mechanism, role-gated minting.</li>
+      <li>Engineered a collection of production-ready EVM primitives including an overcollateralized stablecoin, collision-safe UUPS proxy migrations, MEV-resistant EIP-712 airdrops, VRF lotteries, and fully on-chain generative SVG NFTs.</li>
     </ul>
   </div>
 
