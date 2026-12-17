@@ -5,11 +5,14 @@
 <title>Amit Kumar - Smart Contract Engineer</title>
 <meta name="author" content="Amit Kumar">
 <meta name="description" content="Smart Contract Engineer, Solidity, DeFi Protocol Architecture">
-<meta name="keywords" content="Solidity, Smart Contract, Web3, DeFi, EVM, Assembly, Yul, ERC-3643, ERC-4626, ERC-4337, Account Abstraction, Foundry, Chainlink, Aave, Next.js, Wagmi, Tailwind CSS">
+<meta name="keywords" content="Solidity, Smart Contract, Web3, DeFi, EVM, ERC-3643, ERC-4626, ERC-4337, ERC-5484, UUPS, Account Abstraction, Foundry, Chainlink, Aave, Next.js, Wagmi, Tailwind CSS">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
 <style>
   @page {
     size: A4 portrait;
-    margin: 6mm 9.5mm 6mm 9.5mm;
+    margin: 9.5mm 10.5mm 8.5mm 10.5mm;
   }
 
   * {
@@ -19,149 +22,210 @@
   }
 
   body {
-    font-family: 'Inter', "Liberation Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    font-size: 8.8pt;
-    line-height: 1.5;
-    color: #111827;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    font-size: 8.75pt;
+    line-height: 1.53;
+    color: #1e293b;
     background: #ffffff;
     -webkit-font-smoothing: antialiased;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
   }
 
-  .page { width: 100%; }
+  /* ── CLEAN A4 SCREEN PREVIEW ── */
+  @media screen {
+    body {
+      background: #e2e8f0;
+      padding: 20px 0;
+    }
+    .page {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 0 auto;
+      padding: 9.5mm 10.5mm 8.5mm 10.5mm;
+      background: #ffffff;
+      box-shadow: 0 8px 30px rgba(15, 23, 42, 0.12);
+    }
+  }
+
+  @media print {
+    body {
+      background: #ffffff;
+      padding: 0;
+    }
+    .page {
+      width: 100%;
+      margin: 0;
+      padding: 0;
+      box-shadow: none;
+    }
+  }
 
   /* ── HEADER ── */
   .header {
     text-align: center;
-    margin-bottom: 8px;
-    padding-bottom: 6px;
-    border-bottom: 1.8px solid #111827;
+    margin-bottom: 11px;
+    padding-bottom: 8.5px;
+    border-bottom: 1.5px solid #0f172a;
   }
   .header h1 {
-    font-size: 21pt;
+    font-size: 21.5pt;
     font-weight: 700;
-    letter-spacing: -0.02em;
-    line-height: 1.1;
-    color: #090d16;
-    margin-bottom: 2.5px;
+    letter-spacing: -0.025em;
+    line-height: 1.12;
+    color: #0f172a;
+    margin-bottom: 3px;
   }
   .header .tagline {
-    font-size: 9.3pt;
+    font-size: 9.2pt;
     font-weight: 500;
-    color: #374151;
-    margin-bottom: 3.5px;
-    letter-spacing: 0.01em;
+    color: #334155;
+    margin-bottom: 4.5px;
+    letter-spacing: 0.005em;
   }
   .header .contacts {
-    font-size: 8.4pt;
-    color: #374151;
-    line-height: 1.5;
+    font-size: 8.35pt;
+    color: #475569;
+    line-height: 1.45;
   }
   .header .contacts a {
-    color: #1a4fbd;
+    color: #1d4ed8;
     text-decoration: none;
     font-weight: 500;
   }
-  .sep { color: #9ca3af; margin: 0 6px; }
+  .sep {
+    color: #cbd5e1;
+    margin: 0 6px;
+  }
 
   /* ── SECTION TITLE ── */
   .section-title {
-    font-size: 7.8pt;
+    font-size: 7.75pt;
     font-weight: 700;
     text-transform: uppercase;
-    letter-spacing: 0.11em;
-    color: #090d16;
-    padding-bottom: 2px;
-    margin-top: 9px;
-    margin-bottom: 4.5px;
-    border-bottom: 1px solid #9ca3af;
+    letter-spacing: 0.12em;
+    color: #0f172a;
+    padding-bottom: 2.5px;
+    margin-top: 12px;
+    margin-bottom: 6px;
+    border-bottom: 1px solid #cbd5e1;
   }
 
   /* ── SUMMARY ── */
   .summary {
-    font-size: 8.8pt;
-    line-height: 1.52;
+    font-size: 8.75pt;
+    line-height: 1.55;
     text-align: justify;
-    color: #1f2937;
+    color: #1e293b;
   }
 
   /* ── SKILLS ── */
-  .skills { font-size: 8.8pt; line-height: 1.5; color: #1f2937; }
-  .skills p { margin-bottom: 2px; }
-  .skills strong { font-weight: 600; color: #090d16; }
+  .skills {
+    font-size: 8.75pt;
+    line-height: 1.52;
+    color: #1e293b;
+  }
+  .skills p {
+    margin-bottom: 2.8px;
+  }
+  .skills p:last-child {
+    margin-bottom: 0;
+  }
+  .skills strong {
+    font-weight: 600;
+    color: #0f172a;
+  }
 
   /* ── ENTRIES ── */
-  .entry { margin-top: 6.5px; }
+  .entry {
+    margin-top: 9.5px;
+  }
+  .section-title + .entry {
+    margin-top: 2px;
+  }
   .entry-header {
     display: flex;
     justify-content: space-between;
     align-items: baseline;
-    gap: 8px;
+    gap: 10px;
   }
   .entry-title {
-    font-size: 9.1pt;
+    font-size: 9.15pt;
     font-weight: 700;
-    color: #090d16;
-    line-height: 1.3;
+    color: #0f172a;
+    line-height: 1.32;
+    letter-spacing: -0.01em;
   }
   .entry-title .proj-sub {
     font-size: 8.7pt;
     font-weight: 400;
-    color: #4b5563;
+    color: #475569;
+    letter-spacing: 0;
   }
   .entry-title a {
-    font-size: 7.2pt;
+    font-size: 7.1pt;
     font-weight: 500;
-    color: #1a4fbd;
+    color: #1d4ed8;
+    background-color: #f8fafc;
     text-decoration: none;
-    margin-left: 4px;
-    border: 1px solid #b8ccf4;
+    margin-left: 4.5px;
+    border: 1px solid #cbd5e1;
     border-radius: 3px;
-    padding: 0.5px 4px;
-    vertical-align: middle;
+    padding: 0.5px 4.5px;
+    vertical-align: 0.5px;
+    letter-spacing: 0.01em;
   }
   .entry-date {
-    font-size: 8.3pt;
-    color: #4b5563;
+    font-size: 8.25pt;
+    color: #475569;
     white-space: nowrap;
     font-weight: 500;
+    font-variant-numeric: tabular-nums;
     flex-shrink: 0;
   }
 
   .entry-stack {
-    font-size: 8.1pt;
-    color: #4b5563;
+    font-size: 8.05pt;
+    color: #475569;
     font-style: italic;
-    margin-top: 1.5px;
-    margin-bottom: 2.5px;
+    margin-top: 2px;
+    margin-bottom: 3.5px;
     line-height: 1.4;
   }
 
   /* ── ZERO-GLITCH INLINE ATS BULLETS ── */
   .bullets {
-    margin-top: 2px;
+    margin-top: 2.5px;
   }
   p.bullet {
-    font-size: 8.8pt;
-    line-height: 1.5;
-    margin-bottom: 3.5px;
+    font-size: 8.75pt;
+    line-height: 1.53;
+    margin-bottom: 4px;
     padding-left: 11px;
     text-indent: -11px;
     text-align: justify;
-    color: #1f2937;
+    color: #1e293b;
+  }
+  p.bullet:last-child {
+    margin-bottom: 0;
   }
   p.bullet.left {
     text-align: left;
   }
   p.bullet strong {
-    color: #090d16;
+    color: #0f172a;
     font-weight: 600;
   }
   p.bullet code {
-    font-family: 'Inter', "Liberation Sans", sans-serif;
-    font-weight: 600;
-    background-color: #f3f4f6;
-    padding: 0 4px;
-    border-radius: 2px;
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 7.9pt;
+    font-weight: 500;
+    color: #0f172a;
+    background-color: #f1f5f9;
+    border: 1px solid #e2e8f0;
+    padding: 0.5px 4px;
+    border-radius: 3px;
     text-indent: 0;
     display: inline;
   }
@@ -171,19 +235,33 @@
     display: flex;
     justify-content: space-between;
     align-items: baseline;
-    font-size: 8.8pt;
-    line-height: 1.5;
-    margin-bottom: 2.5px;
-    color: #1f2937;
+    font-size: 8.75pt;
+    line-height: 1.52;
+    margin-bottom: 3.5px;
+    color: #1e293b;
   }
-  .edu-left { flex: 1; }
-  .edu-left strong { color: #090d16; font-weight: 600; }
+  .edu-row:last-child {
+    margin-bottom: 0;
+  }
+  .edu-left {
+    flex: 1;
+  }
+  .edu-left strong {
+    color: #0f172a;
+    font-weight: 600;
+  }
+  .edu-note {
+    font-size: 8.1pt;
+    color: #475569;
+    font-style: italic;
+  }
   .edu-year {
-    color: #4b5563;
+    color: #475569;
     white-space: nowrap;
     flex-shrink: 0;
     font-weight: 500;
-    font-size: 8.3pt;
+    font-size: 8.25pt;
+    font-variant-numeric: tabular-nums;
   }
 </style>
 </head>
@@ -209,35 +287,35 @@
     </div>
   </div>
 
-<!-- SUMMARY -->
-<div class="section-title">Summary</div>
-<div class="summary">
-  Smart contract engineer building security-focused DeFi, RWA, and automation protocols across EVM networks. Experienced in modular Solidity architecture, upfront threat modeling, and stateful Foundry invariant testing, delivering complete systems end to end from gas-efficient core contracts and verified deployments to live Next.js/Wagmi frontends.
-</div>
+  <!-- SUMMARY -->
+  <div class="section-title">Summary</div>
+  <div class="summary">
+    Smart contract engineer building security-focused DeFi, RWA, and automation protocols across EVM networks. Experienced in modular Solidity architecture, upfront threat modeling, and stateful Foundry invariant testing, delivering complete systems end to end from gas-efficient core contracts and verified deployments to live Next.js/Wagmi frontends.
+  </div>
 
   <!-- SKILLS -->
   <div class="section-title">Technical Skills</div>
   <div class="skills">
-    <p><strong>Languages:</strong> Solidity 0.8.24, Yul, EVM Assembly, TypeScript, JavaScript</p>
-    <p><strong>Standards:</strong> ERC-20, ERC-721, ERC-1155, ERC-4626 (Vaults), ERC-3643 (RWA), ERC-4337 (AA), ERC-5484, EIP-712, ERC-1967</p>
-    <p><strong>Security &amp; Testing:</strong> Threat Modeling, Foundry (Unit, Fuzz, Stateful Invariant Testing), Slither, ReentrancyGuard, SafeERC20</p>
-   <p><strong>Protocols &amp; Infra:</strong> Chainlink (Price Feeds, Automation, CCIP, VRF), Aave V3, OpenZeppelin, EVM Networks, Anvil, IPFS, Git</p>
+    <p><strong>Languages:</strong> Solidity 0.8.24, TypeScript, JavaScript</p>
+    <p><strong>Standards:</strong> ERC-20, ERC-721, ERC-4626 (Vaults), ERC-3643 (RWA), ERC-4337 (AA), ERC-5484, EIP-712, ERC-1967 (UUPS)</p>
+    <p><strong>Security &amp; Testing:</strong> Threat Modeling, Foundry (Unit, Fuzz, Stateful Invariant Testing), Slither, CEI Pattern, Access Control</p>
+    <p><strong>Protocols &amp; Infra:</strong> Chainlink (Price Feeds, Automation, CCIP, VRF), Aave V3, OpenZeppelin, EVM Networks, Anvil, IPFS, Git</p>
     <p><strong>Frontend:</strong> Next.js 14/15, React, Wagmi v2, Viem, RainbowKit, TanStack Query v5, Tailwind CSS</p>
   </div>
 
-<!-- EXPERIENCE -->
-<div class="section-title">Experience</div>
-<div class="entry">
-  <div class="entry-header">
-    <div class="entry-title">Smart Contract Engineer <span class="proj-sub">&middot; DeFi &amp; Protocol Engineering &middot; EVM Networks</span></div>
-    <div class="entry-date">2024 &ndash; Present</div>
+  <!-- EXPERIENCE -->
+  <div class="section-title">Experience</div>
+  <div class="entry">
+    <div class="entry-header">
+      <div class="entry-title">Smart Contract Engineer <span class="proj-sub">&middot; DeFi &amp; Protocol Engineering &middot; EVM Networks</span></div>
+      <div class="entry-date">2024 &ndash; Present</div>
+    </div>
+    <div class="bullets" style="margin-top: 3.5px;">
+      <p class="bullet">&bull; Architected and deployed multi-contract EVM protocols for ERC-3643 RWA, ERC-4626 yield vaults, perpetuals, keeper networks, and ERC-4337 governance, integrating Chainlink, Aave V3, and Next.js/Wagmi frontends.</p>
+      <p class="bullet">&bull; Isolated custody, execution, and governance to limit blast radius; threat-modeled flash-loan governance, oracle manipulation, LP share inflation, and reentrancy, validating invariants via stateful Foundry fuzzing.</p>
+      <p class="bullet">&bull; Optimized gas using custom errors, packed storage, O(1) swap-and-pop queues, and constant-gas Merkle claims, alongside pull-payment escrows to prevent external-call DoS.</p>
+    </div>
   </div>
-  <div class="bullets" style="margin-top: 3px;">
-    <p class="bullet">&bull; Architected and deployed multi-contract EVM protocols for ERC-3643 RWA, ERC-4626 yield vaults, perpetuals, keeper networks, and ERC-4337 governance, integrating Chainlink, Aave V3, and Next.js/Wagmi frontends.</p>
-    <p class="bullet">&bull; Isolated custody, execution, and governance to limit blast radius; threat-modeled flash-loan governance, oracle manipulation, LP share inflation, and reentrancy, validating invariants via stateful Foundry fuzzing.</p>
-    <p class="bullet">&bull; Optimized gas using custom errors, packed storage, O(1) swap-and-pop queues, and constant-gas Merkle claims, alongside pull-payment escrows to prevent external-call DoS.</p>
-  </div>
-</div>
 
   <!-- PROJECTS -->
   <div class="section-title">Projects</div>
@@ -254,8 +332,8 @@
     </div>
     <div class="entry-stack">Solidity 0.8.24 &nbsp;&middot;&nbsp; ERC-3643 &nbsp;&middot;&nbsp; Chainlink Automation &amp; Price Feeds &nbsp;&middot;&nbsp; Merkle Distribution &nbsp;&middot;&nbsp; Base Mainnet</div>
     <div class="bullets">
-      <p class="bullet">&bull; Six contracts enforce the compliance stack inside the ERC-20 <code>_update()</code> hook for KYC expiry, OFAC jurisdictions hardcoded as constants (Iran, Russia, North Korea, Syria), accreditation tiers, and per-asset supply caps with no transfer routes around them.</p>
-      <p class="bullet">&bull; NAV oracle trips autonomously on a 15% drawdown within any 24-hour window and requires manual guardian reset so automated systems cannot silently resume after a crash. Merkle distributor delivers constant-gas claims for any holder count.</p>
+      <p class="bullet">&bull; Six isolated contracts enforce compliance inside the ERC-20 <code>_update()</code> hook for KYC expiry, hardcoded OFAC sanctions, accreditation tiers, and per-asset supply caps, with no user-reachable bypass route.</p>
+      <p class="bullet">&bull; NAV oracle trips autonomously on a 15% drawdown within any 24-hour window and requires manual guardian reset; Chainlink-automated Merkle distributor delivers constant-gas yield claims across any holder count.</p>
     </div>
   </div>
 
@@ -271,8 +349,8 @@
     </div>
     <div class="entry-stack">Solidity 0.8.24 &nbsp;&middot;&nbsp; ETH Bonding &amp; Slashing &nbsp;&middot;&nbsp; Fault-Isolated Router &nbsp;&middot;&nbsp; Pull-Payment Escrow &nbsp;&middot;&nbsp; Base Mainnet</div>
     <div class="bullets">
-      <p class="bullet">&bull; ETH-bonded operators race to execute registered jobs and earn from the reward pool. Faulty execution triggers automatic slashing; three slashes permanently jail the operator autonomously.</p>
-      <p class="bullet">&bull; Every external call runs inside its own try/catch so a malicious job that intentionally reverts cannot block the batch. Active queue uses swap-and-pop for O(1) removal.</p>
+      <p class="bullet">&bull; ETH-bonded operators compete to execute due jobs for pull-payment escrow rewards; faulty execution triggers automated bond slashing, with three slashes permanently jailing the operator.</p>
+      <p class="bullet">&bull; Stateless execution router holds zero ETH and wraps every external call in a <code>try/catch</code> boundary so reverting jobs cannot block batches; active job queue uses swap-and-pop for O(1) removal.</p>
     </div>
   </div>
 
@@ -288,46 +366,45 @@
     </div>
     <div class="entry-stack">Solidity 0.8.24 &nbsp;&middot;&nbsp; ERC-4626 Vault &nbsp;&middot;&nbsp; Aave V3 Yield Routing &nbsp;&middot;&nbsp; Token-Weighted DAO &nbsp;&middot;&nbsp; On-Chain SVG NFT &nbsp;&middot;&nbsp; Base Mainnet</div>
     <div class="bullets">
-      <p class="bullet">&bull; ERC-4626 vault routes idle USDC into Aave V3 so LPs earn yield on unused capital. Claims run through a 7-day governance window with prior-block snapshot voting, closing flash-loan governance attacks by design rather than by guard.</p>
-      <p class="bullet">&bull; Each policy mints as an on-chain SVG NFT: coverage tier, expiry, and status rendered live from contract storage. No IPFS, no server, no re-mint on tier change.</p>
+      <p class="bullet">&bull; ERC-4626 vault routes idle USDC into Aave V3 so LPs earn continuous yield on underwriting capital; claims run through a 7-day governance window with prior-block snapshot voting to prevent flash-loan capture.</p>
+      <p class="bullet">&bull; Active policies mint as transferable ERC-721 NFTs with dynamic on-chain SVG metadata reflecting live coverage states directly from contract storage, with zero IPFS or server dependencies.</p>
     </div>
   </div>
 
   <div class="entry">
-  <div class="entry-header">
-    <div class="entry-title">
-      Additional Contracts &amp; EVM Primitives
-      <a href="https://github.com/NexTechArchitect?tab=repositories">GitHub</a>
+    <div class="entry-header">
+      <div class="entry-title">
+        Additional Contracts &amp; EVM Primitives
+        <a href="https://github.com/NexTechArchitect?tab=repositories">GitHub</a>
+      </div>
+      <div class="entry-date">2024 &ndash; 2026</div>
     </div>
-    <div class="entry-date">2024 &ndash; 2026</div>
+    <div class="bullets">
+      <p class="bullet left">&bull; <strong>50x Perpetuals DEX</strong> (ERC-4337 gasless trading, Chainlink CCIP cross-chain margin, invariant-tested vault accounting) &nbsp;&middot;&nbsp; <strong>Sentinel DAO</strong> (48-hour timelock, minority rage-quit exit, Aave V3 treasury yield).</p>
+      <p class="bullet left">&bull; <strong>DSC Stablecoin</strong> (over-collateralized WETH/WBTC, Chainlink feeds, invariant-tested solvency) &nbsp;&middot;&nbsp; <strong>ERC-5484 Reputation</strong> (UUPS engine, dynamic on-chain SVG medals) &nbsp;&middot;&nbsp; Perpetuals engine ported to Polkadot Hub for <strong>Polkadot Solidity Hackathon 2026</strong>.</p>
+    </div>
   </div>
-  <div class="bullets">
-    <p class="bullet left">&bull; <strong>50x Perpetuals DEX</strong> (ERC-4337 gasless, Chainlink CCIP cross-chain margin, invariant-tested vault accounting) &nbsp;&middot;&nbsp; <strong>Sentinel DAO</strong> (48-hour timelock, rage-quit exit, prior-block snapshot voting).</p>
-    <p class="bullet left">&bull; Overcollateralized stablecoin (Chainlink feeds, invariant-tested solvency) &nbsp;&middot;&nbsp; UUPS ERC-5484 reputation system (on-chain SVG medals, dynamic scoring) &nbsp;&middot;&nbsp; Perpetuals engine ported to Polkadot Hub and submitted to <strong>Polkadot Solidity Hackathon 2026</strong>.</p>
-  </div>
-</div>
 
   <!-- EDUCATION -->
-  <div class="section-title" style="margin-top: 8.5px;">Education &amp; Certifications</div>
+  <div class="section-title">Education &amp; Certifications</div>
   <div class="edu-row">
     <div class="edu-left">
       <strong>Cyfrin Updraft &nbsp;&middot;&nbsp; Advanced Solidity &amp; Smart Contract Security</strong>
-      <em style="font-size:8.1pt; color:#4b5563;">&nbsp;(Patrick Collins)</em>
     </div>
-    <div class="edu-year">2024</div>
+    <div class="edu-year">2024 &ndash; 2025</div>
   </div>
   <div class="edu-row">
     <div class="edu-left">
       <strong>Alchemy University &nbsp;&middot;&nbsp; Ethereum Developer Bootcamp</strong>
-      <em style="font-size:8.1pt; color:#4b5563;">&nbsp;(EVM internals, Web3 frontend integration)</em>
+      <span class="edu-note">&nbsp;(EVM internals, Web3 frontend integration)</span>
     </div>
     <div class="edu-year">2024</div>
   </div>
-  <div class="edu-row" style="margin-bottom: 0;">
+  <div class="edu-row">
     <div class="edu-left">
       <strong>B.Sc. Science &nbsp;&middot;&nbsp; Cluster University of Jammu</strong>
     </div>
-    <div class="edu-year">2022</div>
+    <div class="edu-year">2023</div>
   </div>
 
 </div>
