@@ -12,7 +12,7 @@
 <style>
   @page {
     size: A4 portrait;
-    margin: 9.5mm 10.5mm 8.5mm 10.5mm;
+    margin: 7.5mm 10mm 7mm 10mm;
   }
 
   * {
@@ -24,9 +24,9 @@
   body {
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     font-feature-settings: "cv02", "cv03", "cv04", "cv11";
-    font-size: 8.75pt;
-    line-height: 1.53;
-    color: #1e293b;
+    font-size: 8.8pt;
+    line-height: 1.46;
+    color: #111111;
     background: #ffffff;
     -webkit-font-smoothing: antialiased;
     -webkit-print-color-adjust: exact;
@@ -36,16 +36,16 @@
   /* ── CLEAN A4 SCREEN PREVIEW ── */
   @media screen {
     body {
-      background: #e2e8f0;
+      background: #e5e7eb;
       padding: 20px 0;
     }
     .page {
       width: 210mm;
       min-height: 297mm;
       margin: 0 auto;
-      padding: 9.5mm 10.5mm 8.5mm 10.5mm;
+      padding: 7.5mm 10mm 7mm 10mm;
       background: #ffffff;
-      box-shadow: 0 8px 30px rgba(15, 23, 42, 0.12);
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.14);
     }
   }
 
@@ -65,84 +65,84 @@
   /* ── HEADER ── */
   .header {
     text-align: center;
-    margin-bottom: 11px;
-    padding-bottom: 8.5px;
-    border-bottom: 1.5px solid #0f172a;
+    margin-bottom: 8px;
+    padding-bottom: 6.5px;
+    border-bottom: 1.6px solid #000000;
   }
   .header h1 {
-    font-size: 21.5pt;
+    font-size: 21pt;
     font-weight: 700;
     letter-spacing: -0.025em;
-    line-height: 1.12;
-    color: #0f172a;
-    margin-bottom: 3px;
+    line-height: 1.1;
+    color: #000000;
+    margin-bottom: 2.5px;
   }
   .header .tagline {
     font-size: 9.2pt;
     font-weight: 500;
-    color: #334155;
-    margin-bottom: 4.5px;
+    color: #1f1f1f;
+    margin-bottom: 3.5px;
     letter-spacing: 0.005em;
   }
   .header .contacts {
     font-size: 8.35pt;
-    color: #475569;
-    line-height: 1.45;
+    color: #262626;
+    line-height: 1.42;
   }
   .header .contacts a {
-    color: #1d4ed8;
+    color: #1142aa;
     text-decoration: none;
-    font-weight: 500;
+    font-weight: 600;
   }
   .sep {
-    color: #cbd5e1;
+    color: #71717a;
     margin: 0 6px;
   }
 
   /* ── SECTION TITLE ── */
   .section-title {
-    font-size: 7.75pt;
+    font-size: 7.9pt;
     font-weight: 700;
     text-transform: uppercase;
-    letter-spacing: 0.12em;
-    color: #0f172a;
-    padding-bottom: 2.5px;
-    margin-top: 12px;
-    margin-bottom: 6px;
-    border-bottom: 1px solid #cbd5e1;
+    letter-spacing: 0.11em;
+    color: #000000;
+    padding-bottom: 2px;
+    margin-top: 9.5px;
+    margin-bottom: 4.5px;
+    border-bottom: 1px solid #52525b;
   }
 
   /* ── SUMMARY ── */
   .summary {
-    font-size: 8.75pt;
-    line-height: 1.55;
+    font-size: 8.8pt;
+    line-height: 1.48;
     text-align: justify;
-    color: #1e293b;
+    color: #111111;
   }
 
   /* ── SKILLS ── */
   .skills {
-    font-size: 8.75pt;
-    line-height: 1.52;
-    color: #1e293b;
+    font-size: 8.8pt;
+    line-height: 1.46;
+    color: #111111;
   }
   .skills p {
-    margin-bottom: 2.8px;
+    margin-bottom: 2.2px;
   }
   .skills p:last-child {
     margin-bottom: 0;
   }
   .skills strong {
     font-weight: 600;
-    color: #0f172a;
+    color: #000000;
   }
 
   /* ── ENTRIES ── */
   .entry {
-    margin-top: 9.5px;
+    margin-top: 7.5px;
   }
   .section-title + .entry {
-    margin-top: 2px;
+    margin-top: 1.5px;
   }
   .entry-header {
     display: flex;
@@ -153,24 +153,24 @@
   .entry-title {
     font-size: 9.15pt;
     font-weight: 700;
-    color: #0f172a;
-    line-height: 1.32;
+    color: #000000;
+    line-height: 1.3;
     letter-spacing: -0.01em;
   }
   .entry-title .proj-sub {
-    font-size: 8.7pt;
+    font-size: 8.75pt;
     font-weight: 400;
-    color: #475569;
+    color: #262626;
     letter-spacing: 0;
   }
   .entry-title a {
     font-size: 7.1pt;
-    font-weight: 500;
-    color: #1d4ed8;
-    background-color: #f8fafc;
+    font-weight: 600;
+    color: #1142aa;
+    background-color: #f4f7fe;
     text-decoration: none;
     margin-left: 4.5px;
-    border: 1px solid #cbd5e1;
+    border: 1px solid #93b4f5;
     border-radius: 3px;
     padding: 0.5px 4.5px;
     vertical-align: 0.5px;
@@ -178,7 +178,7 @@
   }
   .entry-date {
     font-size: 8.25pt;
-    color: #475569;
+    color: #262626;
     white-space: nowrap;
     font-weight: 500;
     font-variant-numeric: tabular-nums;
@@ -186,26 +186,26 @@
   }
 
   .entry-stack {
-    font-size: 8.05pt;
-    color: #475569;
+    font-size: 8.1pt;
+    color: #333333;
     font-style: italic;
-    margin-top: 2px;
-    margin-bottom: 3.5px;
-    line-height: 1.4;
+    margin-top: 1.5px;
+    margin-bottom: 2.5px;
+    line-height: 1.38;
   }
 
   /* ── ZERO-GLITCH INLINE ATS BULLETS ── */
   .bullets {
-    margin-top: 2.5px;
+    margin-top: 2px;
   }
   p.bullet {
-    font-size: 8.75pt;
-    line-height: 1.53;
-    margin-bottom: 4px;
+    font-size: 8.8pt;
+    line-height: 1.46;
+    margin-bottom: 3px;
     padding-left: 11px;
     text-indent: -11px;
     text-align: justify;
-    color: #1e293b;
+    color: #111111;
   }
   p.bullet:last-child {
     margin-bottom: 0;
@@ -214,16 +214,16 @@
     text-align: left;
   }
   p.bullet strong {
-    color: #0f172a;
+    color: #000000;
     font-weight: 600;
   }
   p.bullet code {
     font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
     font-size: 7.9pt;
-    font-weight: 500;
-    color: #0f172a;
-    background-color: #f1f5f9;
-    border: 1px solid #e2e8f0;
+    font-weight: 600;
+    color: #000000;
+    background-color: #eef2f6;
+    border: 1px solid #cbd5e1;
     padding: 0.5px 4px;
     border-radius: 3px;
     text-indent: 0;
@@ -235,10 +235,10 @@
     display: flex;
     justify-content: space-between;
     align-items: baseline;
-    font-size: 8.75pt;
-    line-height: 1.52;
-    margin-bottom: 3.5px;
-    color: #1e293b;
+    font-size: 8.8pt;
+    line-height: 1.46;
+    margin-bottom: 2.8px;
+    color: #111111;
   }
   .edu-row:last-child {
     margin-bottom: 0;
@@ -247,16 +247,16 @@
     flex: 1;
   }
   .edu-left strong {
-    color: #0f172a;
+    color: #000000;
     font-weight: 600;
   }
   .edu-note {
-    font-size: 8.1pt;
-    color: #475569;
+    font-size: 8.15pt;
+    color: #333333;
     font-style: italic;
   }
   .edu-year {
-    color: #475569;
+    color: #262626;
     white-space: nowrap;
     flex-shrink: 0;
     font-weight: 500;
@@ -310,7 +310,7 @@
       <div class="entry-title">Smart Contract Engineer <span class="proj-sub">&middot; DeFi &amp; Protocol Engineering &middot; EVM Networks</span></div>
       <div class="entry-date">2024 &ndash; Present</div>
     </div>
-    <div class="bullets" style="margin-top: 3.5px;">
+    <div class="bullets" style="margin-top: 2.5px;">
       <p class="bullet">&bull; Architected and deployed multi-contract EVM protocols for ERC-3643 RWA, ERC-4626 yield vaults, perpetuals, keeper networks, and ERC-4337 governance, integrating Chainlink, Aave V3, and Next.js/Wagmi frontends.</p>
       <p class="bullet">&bull; Isolated custody, execution, and governance to limit blast radius; threat-modeled flash-loan governance, oracle manipulation, LP share inflation, and reentrancy, validating invariants via stateful Foundry fuzzing.</p>
       <p class="bullet">&bull; Optimized gas using custom errors, packed storage, O(1) swap-and-pop queues, and constant-gas Merkle claims, alongside pull-payment escrows to prevent external-call DoS.</p>
